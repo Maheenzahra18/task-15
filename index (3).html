@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>LAND Interiors | Bespoke Luxury Living</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#99a6de",
+                        "tertiary": "#262829",
+                        "inverse-on-surface": "#f0f1f2",
+                        "primary-fixed-dim": "#b6c4fd",
+                        "on-secondary-fixed-variant": "#414752",
+                        "surface-variant": "#e1e3e4",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary": "#585f6b",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-container-highest": "#e1e3e4",
+                        "secondary-fixed-dim": "#c1c7d5",
+                        "surface-dim": "#d9dadb",
+                        "surface-container": "#edeeef",
+                        "surface-container-high": "#e7e8e9",
+                        "tertiary-container": "#3c3e3e",
+                        "background": "#f8f9fa",
+                        "outline": "#767680",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#b6c4fd",
+                        "secondary-container": "#dde2f1",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "primary-fixed": "#dce1ff",
+                        "surface-container-low": "#f3f4f5",
+                        "on-secondary-container": "#5e6571",
+                        "on-surface-variant": "#45464f",
+                        "outline-variant": "#c6c6d0",
+                        "surface": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#4e5c8e",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-fixed-variant": "#364475",
+                        "secondary-fixed": "#dde2f1",
+                        "on-tertiary-container": "#a8a9a9",
+                        "on-secondary": "#ffffff",
+                        "primary": "#162554",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#061747",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "primary-container": "#2d3b6b",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2e3132",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "on-background": "#191c1d",
+                        "on-secondary-fixed": "#151c26"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .editorial-shadow {
+            box-shadow: 0 12px 48px -12px rgba(25, 28, 29, 0.04);
+        }
+
+        .glass-header {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary">
+    <!-- TopNavBar Component -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md">
+        <div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto">
+            <a class="text-2xl font-bold tracking-tighter text-[#2D3B6B] dark:text-white font-headline" href="#">LAND
+                Interiors</a>
+            <div class="hidden md:flex items-center space-x-12">
+                <a class="font-manrope tracking-tight font-medium text-[#2D3B6B] dark:text-white border-b-2 border-[#2D3B6B] pb-1 transition-all duration-300"
+                    href="#">Home</a>
+                <a class="font-manrope tracking-tight font-medium text-slate-500 dark:text-slate-400 hover:text-[#2D3B6B] transition-all duration-300"
+                    href="#">Projects</a>
+                <a class="font-manrope tracking-tight font-medium text-slate-500 dark:text-slate-400 hover:text-[#2D3B6B] transition-all duration-300"
+                    href="#">About</a>
+                <a class="font-manrope tracking-tight font-medium text-slate-500 dark:text-slate-400 hover:text-[#2D3B6B] transition-all duration-300"
+                    href="#">Blog</a>
+            </div>
+            <button
+                class="bg-primary text-on-primary px-8 py-3 rounded-lg font-headline font-semibold text-sm tracking-wide transition-transform hover:scale-102">
+                Contact Us
+            </button>
+        </div>
+    </nav>
+    <main class="pt-24">
+        <!-- Hero Section: Asymmetric Layout -->
+        <section class="min-h-[921px] flex flex-col md:flex-row items-center overflow-hidden">
+            <div class="w-full md:w-[55%] h-[614px] md:h-[921px] relative">
+                <img style="margin-left: 30px; height: 800px; width:1150px" Living Room class="w-full h-full object-cover"
+                    data-alt="Modern high-end living room with floor-to-ceiling windows, sculptural furniture, and neutral tones in soft natural morning light"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe085qy-CP4YirPr3dFNGo230Kyn4T7nTUHYMoagvtl2m_NqWW1Gb0shgyiI5Ugv4H-OTocobzZCJvr43IrIQsk0kWeCbcJa2rNErj9MLt1VSInMX6AArhe7KZuIdIaqOfqRmcUVYSPZZWpfo2frwItIHygBjiRAIGsJCKpfKPmesTLK45FZ2UIEEi9KKRO4sN9GQ0U5KmIBmcB9A2eRwxCxiaidJdPgnXAidLlS97t4fwZs2zyeBWKXab9V6utme_tGB6lF0VeLAX" />
+            </div>
+            <div class="w-full md:w-[45%] px-12 py-16 md:py-0 md:pl-24 md:pr-16 flex flex-col justify-center">
+                <span class="font-label text-xs uppercase tracking-[0.3em] text-secondary mb-6 block">Premium
+                    Residences</span>
+                <h1
+                    class="font-headline text-5xl lg:text-7xl font-extrabold tracking-tighter leading-[0.95] text-primary mb-8">
+                    Get personalised home interiors in just 50 days
+                </h1>
+                <p class="text-secondary body-lg mb-12 max-w-md">
+                    Transform your space with LAND Interiors' bespoke design philosophy, where architectural precision
+                    meets curated comfort.
+                </p>
+                <div>
+                    <button
+                        class="bg-primary text-on-primary px-10 py-5 rounded-md font-headline font-bold text-sm tracking-widest hover:bg-primary-container transition-all duration-300 shadow-xl shadow-primary/20">
+                        SPEAK WITH AN ONLINE CONSULTANT
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Features Section: Tonal Shift Boundary -->
+        <section class="bg-surface-container-low py-32">
+            <div class="max-w-7xl mx-auto px-12">
+                <div class="mb-20">
+                    <h2 class="font-headline text-3xl font-bold text-primary tracking-tight">Why LAND Interiors</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+                    <div class="group">
+                        <div
+                            class="mb-6 flex items-center justify-center w-16 h-16 bg-white rounded-full editorial-shadow">
+                            <span class="material-symbols-outlined text-primary text-3xl">calendar_today</span>
+                        </div>
+                        <h3 class="font-headline text-xl font-bold mb-4">50 days or we pay you rent</h3>
+                        <p class="text-secondary leading-relaxed">Our time-tested execution protocol ensures your
+                            project is delivered with surgical precision and speed.</p>
+                    </div>
+                    <div class="group">
+                        <div
+                            class="mb-6 flex items-center justify-center w-16 h-16 bg-white rounded-full editorial-shadow">
+                            <span
+                                class="material-symbols-outlined text-primary text-3xl">sentiment_very_satisfied</span>
+                        </div>
+                        <h3 class="font-headline text-xl font-bold mb-4">1500+ happy customers</h3>
+                        <p class="text-secondary leading-relaxed">A legacy of trust built through hundreds of luxury
+                            home transformations across the globe.</p>
+                    </div>
+                    <div class="group">
+                        <div
+                            class="mb-6 flex items-center justify-center w-16 h-16 bg-white rounded-full editorial-shadow">
+                            <span class="material-symbols-outlined text-primary text-3xl">architecture</span>
+                        </div>
+                        <h3 class="font-headline text-xl font-bold mb-4">300+ design experts</h3>
+                        <p class="text-secondary leading-relaxed">Access to a curated pool of international designers
+                            specialized in contemporary minimalist aesthetics.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Process Section: Immersive Overlay -->
+        <section class="relative min-h-[716px] flex items-center py-24 overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img alt="Interior Design Process" class="w-full h-full object-cover"
+                    data-alt="Sleek modern kitchen and dining area with marble accents and warm atmospheric lighting, seen through a soft focal lens"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCogMO2V0SzJgV8-pMRPJKsQb4OxNzZ-ANhjjpc2WcMeDzR35IL3tcq62IvluzTdflZjaZ4UOjyalp4-QQBtD7Eqi6Z0_UF5v7A9jr_M34A1aSI3TPXtCUX-tnVAk3GNiWwJ-SPCkq1NmrTBqkr1G6aXW7C7IKG4vvZUzTjJPtv_FHeRIF8z9GM7ZRek60li850FNEsKhRYkf9AMyJsGe46iwvjBdUH3Dh-0pWeucisnfj2k1xhmbP2m0gBlEO-HAi7jNcUVUlrxO7L" />
+                <div class="absolute inset-0 bg-primary/90 mix-blend-multiply"></div>
+            </div>
+            <div class="relative z-10 max-w-7xl mx-auto px-12 w-full text-white">
+                <h2 class="font-headline text-4xl md:text-5xl font-bold mb-20 max-w-2xl leading-tight">
+                    Make your dream interior in 3 easy steps
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div class="border-l-2 border-white/20 pl-8 py-4 transition-colors hover:border-white">
+                        <span class="font-headline text-5xl font-bold opacity-30 mb-6 block">01</span>
+                        <h3 class="text-2xl font-bold mb-4">Explore</h3>
+                        <p class="text-on-primary-container font-light leading-relaxed">Begin your journey by
+                            discovering styles that resonate with your personal aesthetic in our digital gallery.</p>
+                    </div>
+                    <div class="border-l-2 border-white/20 pl-8 py-4 transition-colors hover:border-white">
+                        <span class="font-headline text-5xl font-bold opacity-30 mb-6 block">02</span>
+                        <h3 class="text-2xl font-bold mb-4">Design</h3>
+                        <p class="text-on-primary-container font-light leading-relaxed">Collaborate with our senior
+                            architects to craft a blueprint that balances form, function, and luxury.</p>
+                    </div>
+                    <div class="border-l-2 border-white/20 pl-8 py-4 transition-colors hover:border-white">
+                        <span class="font-headline text-5xl font-bold opacity-30 mb-6 block">03</span>
+                        <h3 class="text-2xl font-bold mb-4">Move-in</h3>
+                        <p class="text-on-primary-container font-light leading-relaxed">Relax as we bring your vision to
+                            life with artisanal craftsmanship and professional project management.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Blogs/Projects Section: Bento Grid -->
+        <section class="py-32 bg-surface">
+            <div class="max-w-7xl mx-auto px-12">
+                <div class="flex justify-between items-end mb-16">
+                    <div>
+                        <span class="font-label text-xs uppercase tracking-[0.3em] text-secondary mb-4 block">Editorial
+                            Insights</span>
+                        <h2 class="font-headline text-4xl font-bold text-primary">Journal &amp; Latest Projects</h2>
+                    </div>
+                    <a class="text-primary font-bold text-sm tracking-widest border-b-2 border-primary/20 pb-1 hover:border-primary transition-all"
+                        href="#">VIEW ALL JOURNAL</a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8 h-auto">
+                    <!-- Featured Article -->
+                    <div class="md:col-span-7 group cursor-pointer">
+                        <div class="overflow-hidden rounded-sm mb-6 aspect-[16/9]">
+                            <img alt="Modern Living"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                                data-alt="Minimalist living room with soft beige upholstery, architectural lighting, and a single large abstract painting"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXcE2Juq-k5R-l1c0ZtD6sgdI9ek1jmzyMMY5v7dOsDuicvlY4jEuXwyseu-lGJOdjrdRDbYmCx9Za1YmqTqvNI_hvERz0qHu9SeBylJ08vuy-nolYXSNMBNHE5UE7E1QlOlHtMHOfcaSiz4yVRlshmcFffpaq_gEGScCeG6DKjfbcTgV4ibONeaazhqQnfsYdQmyD8ddsxejNq0cGBV2wsPSkLz-me_O0brO9gtTAW8iiVF63NcQjmJgA9l_4ULj0zHboJb5lBnJI" />
+                        </div>
+                        <h4 class="font-headline text-2xl font-bold text-primary mb-3">The Art of Minimalist Living:
+                            Less is Premium</h4>
+                        <p class="text-secondary line-clamp-2">Exploring how architectural restraint can create spaces
+                            that feel more expansive and luxurious through the use of high-quality materials.</p>
+                    </div>
+                    <!-- Sidebar Articles -->
+                    <div class="md:col-span-5 flex flex-col gap-8">
+                        <div class="flex gap-6 group cursor-pointer">
+                            <div class="w-1/3 aspect-square overflow-hidden rounded-sm">
+                                <img alt="Exterior"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                    data-alt="Modern concrete house exterior with large glass facades and integrated garden landscaping at twilight"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmKJDez5Pa8yjbO_nbMknH5-o4Ym-shPgn7bVYiyKCE7ktLfWVXl90_F_ysyYj2v-NzytUhc8Emonjl2TaGWNub7UKH6Ukd55y5MIHY6pdgoqQGFHMWL9ReMp2Dj6aYerhz5vgh7ESD4zaKWluYEpJO-9PDJsYWyg7oyxKuDB45WqAnu_wMGGiDGP0xcA9K6z0mqy0p_6qQ7WKcLl7G6nXzqQYkI_M0rtZ1ysIZLE5Wt_P_n6Fr4KE4ZqtbwPIm2aQUptj4MeLFj6g" />
+                            </div>
+                            <div class="w-2/3">
+                                <h4 class="font-headline text-lg font-bold text-primary mb-2 leading-snug">Structural
+                                    Symmetries in Modern Exteriors</h4>
+                                <span class="text-xs uppercase tracking-widest text-secondary/60">Architectural
+                                    Digest</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 group cursor-pointer">
+                            <div class="w-1/3 aspect-square overflow-hidden rounded-sm">
+                                <img alt="Workspace"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                    data-alt="Minimalist home office with custom oak desk, designer chair, and organized aesthetic shelves"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUNLNSskK3NMVWLAmlRUL2fyn8P8Ywt373t-k16NtQJdOH6VWL7_i009EosQvduPZooV9w2zgxJOomogAocZQXJrcpEwHcybjZmFhtIul0pEm8Q1aOMubFEzgGa0ikwOo9C2kivRcSJssgEUORkgEmkwX9VXtVS-HKO2RLLSZh_YGQhXNsj2Zbgh9GSjihvdb9ZmiqMEjVxjB7MdGkfzf999625swawUmn43OhCqISY0lzxC7tkLHZ8R06cHv7xJA-xIY1ut-BbZl9" />
+                            </div>
+                            <div class="w-2/3">
+                                <h4 class="font-headline text-lg font-bold text-primary mb-2 leading-snug">Redefining
+                                    the Executive Home Workspace</h4>
+                                <span class="text-xs uppercase tracking-widest text-secondary/60">Functional
+                                    Design</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 group cursor-pointer">
+                            <div class="w-1/3 aspect-square overflow-hidden rounded-sm">
+                                <img alt="Bedroom"
+                                    class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                    data-alt="Luxury bedroom suite with soft grey linens, integrated ambient lighting, and panoramic views"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRqExapWCuxZuVF5b-u7YriIuTepAB_nyHKWj_yMTYa42foj5MEHiIMplCN1hMhCKMVNHk2Il2ZnNb7a98icSwmPCHp09s8KXWyZYCr93jT-D2wrmn5-vM6KW78u9Tucgn3uxQNfdNn5LwljkfLCzcXMaQq2CtJ0P5W0s5_K3R3B_rSePzTts9ZfNz7u9VCUBQBByEh6mYErP0BxJ8bbKRPYHKarDVrlbmT7N2tkrR9qEopPn-7n7Vku9wyqtezMbTfDHbr0Yy2HW3" />
+                            </div>
+                            <div class="w-2/3">
+                                <h4 class="font-headline text-lg font-bold text-primary mb-2 leading-snug">The
+                                    Psychology of the Sanctuary Bedroom</h4>
+                                <span class="text-xs uppercase tracking-widest text-secondary/60">Wellness Series</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Portfolio & Testimonials Section -->
+        <section class="py-32 bg-surface-container overflow-hidden">
+            <div class="max-w-7xl mx-auto px-12">
+                <div class="mb-24">
+                    <span class="font-label text-xs uppercase tracking-[0.3em] text-secondary mb-4 block">Case
+                        Studies</span>
+                    <h2 class="font-headline text-4xl font-bold text-primary mb-12">Our Projects</h2>
+                    <div
+                        class="relative bg-surface-container-lowest rounded-sm overflow-hidden flex flex-col lg:flex-row editorial-shadow">
+                        <div class="lg:w-3/5 h-[500px]">
+                            <img alt="The Skyloft Project" class="w-full h-full object-cover"
+                                data-alt="Spacious luxury penthouse living area with high ceilings, industrial windows, and warm wooden accents"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7I8CfJAv9E8Pe7cF2RIDtSE0yA-yJDafOQ_y-z3mz6ODYR13XHlrWSKUGmnfEDpFax2ozcEgrCPWcBg-kJ-I7sF7PCRPmqbZEtZBoDCEEgWph7Xw_F5eNGwC-zp5-DhN-AOjHW2v8Y61WjYKMeDgK6ebySCNVTnnArYW_QCXGdDUNZHNEuKjdIoSepxYu2nPOx8Te3BltXFXtZ04fDp82uT2ALHbgmdD3mQ281UeATDuq2NZ6nL0c30m_vW-PSNigt0GvnD0K22Is" />
+                        </div>
+                        <div class="lg:w-2/5 p-16 flex flex-col justify-center">
+                            <h3 class="font-headline text-3xl font-bold text-primary mb-6">The Skyloft Residency</h3>
+                            <p class="text-secondary leading-relaxed mb-8">
+                                A 4,500 sq. ft. penthouse reimagined as a fluid gallery of light and wood. Every corner
+                                was bespoke-engineered to reflect the client's passion for Scandinavian functionalism.
+                            </p>
+                            <button
+                                class="w-fit text-primary font-bold text-sm tracking-widest border-b-2 border-primary pb-1 hover:opacity-70 transition-all">
+                                EXPLORE PROJECT
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonials: Circular Headshots -->
+                <div class="pt-16">
+                    <h3 class="font-headline text-2xl font-bold text-center text-primary mb-20">Voices of Satisfaction
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                        <div class="text-center px-4">
+                            <div
+                                class="w-24 h-24 mx-auto mb-8 rounded-full overflow-hidden editorial-shadow border-4 border-white">
+                                <img alt="Client portrait" class="w-full h-full object-cover"
+                                    data-alt="Portrait of a middle-aged man with short dark hair and a warm professional smile in soft lighting"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOmgtpMNtyGP-QnEQykEo5MJHY6sX9u_xAPVAMOJ9XMRrmJ_5Jp7dwzqqDZ5KXloHtNxWYGvxSd2NAZPFpQ9u8bm4tU_syhRA8dhRkG6D0RpAMEX-aEkbk-6Onyb-r4DF6IrPrDww1grDbK8mt2wCdM4gTSoOciAH0vsQoiqprCBQL2vEm7lDkmpiMjX7DJ29JlxltqJpei4M1ktY-V58CHKTOck1kvmNbzbvL7qp7t7zeJB6rx5GecJ859n4DwwFcpM2ZPzkJ_bsz" />
+                            </div>
+                            <p class="text-secondary italic mb-6 leading-relaxed">"The attention to detail and adherence
+                                to the timeline was unprecedented. LAND Interiors delivered more than just a home; they
+                                delivered peace of mind."</p>
+                            <h5 class="font-headline font-bold text-primary">Marcus Sterling</h5>
+                            <span class="text-xs text-secondary/60 uppercase tracking-widest">Skyloft Owner</span>
+                        </div>
+                        <div class="text-center px-4">
+                            <div
+                                class="w-24 h-24 mx-auto mb-8 rounded-full overflow-hidden editorial-shadow border-4 border-white">
+                                <img alt="Client portrait" class="w-full h-full object-cover"
+                                    data-alt="Portrait of a woman with long wavy brown hair, smiling brightly in an outdoor setting with blurred background"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9Oc7pD9tu_vCbsdC6cR6wr-sY_WQeQigOH94g1C8LBgjRj1MH8vq4tDsLMEpz8Kut4dfMDAPRz3-5mjzyDADCgR5Zi3QY19leV028M2AzooPu_aQQQmK9JEHhNwAY-bo7YHJFbJxROm8LqRMzyS1n_-C8ydx58rfAN5BJF3faF2_LRnQPhoxhWlmxeBlF3NZLUhoUYT-UWOvIyquLn5WZ1su2Ct-5NHcE4H-IkI5LefCjy4kAYBoQloLqALUI0LKf1R7lltXdSAAp" />
+                            </div>
+                            <p class="text-secondary italic mb-6 leading-relaxed">"I was skeptical about the 50-day
+                                promise, but they surpassed it with such elegance. My home office is now my favorite
+                                place on earth."</p>
+                            <h5 class="font-headline font-bold text-primary">Elena Rodriguez</h5>
+                            <span class="text-xs text-secondary/60 uppercase tracking-widest">Creative Director</span>
+                        </div>
+                        <div class="text-center px-4">
+                            <div
+                                class="w-24 h-24 mx-auto mb-8 rounded-full overflow-hidden editorial-shadow border-4 border-white">
+                                <img alt="Client portrait" class="w-full h-full object-cover"
+                                    data-alt="Portrait of a smiling young man with light beard and short blond hair in casual professional attire"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5M8qzxWEuFLusgHbJHXs5lPXZnf5bGk3Ne_2ZhoEHOFOe27MQZQRCD8sbGDBZNs7Y8ndlSq_Gw_oFKV1Pr0NoVvGi9T5JR2LMOle5lmVhNJih_1ATslfnKX60xPLSOQFQJVjT9vr1WGcd1nTNITyWrfXnGJ1zha_I3Xf5Kpr9y8dIdCKT-DNe7XjNUjTPHrW-TtFlPuTdPf0f6m88h9YKxMxZzSphNemY8lIKLId8Sn0Ob2FmAQvOgsx4BfpMdISWUZo5ljIz4BBs" />
+                            </div>
+                            <p class="text-secondary italic mb-6 leading-relaxed">"Professionalism at its peak. The
+                                design consultation felt deeply personal, yet the execution was industrial-grade
+                                efficiency."</p>
+                            <h5 class="font-headline font-bold text-primary">Julian Vance</h5>
+                            <span class="text-xs text-secondary/60 uppercase tracking-widest">Tech Entrepreneur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <button style="height: 50px; width: 150px;border-radius: 3px; background-color: rgb(23, 23, 61); color: white; border: none; margin-left: 1150px; margin-bottom: 17px; margin-top: 12px;">SEND</button>
+    <!-- Footer Component -->
+    <footer class="bg-[#2D3B6B] dark:bg-slate-950 text-white">
+        <div
+            class="flex flex-col md:flex-row justify-between items-start px-12 py-16 gap-8 w-full max-w-screen-2xl mx-auto">
+            <div class="max-w-xs">
+                <span class="text-xl font-bold text-white mb-6 block font-headline">LAND Interiors</span>
+                <p class="text-slate-300 font-inter text-sm leading-relaxed">
+                    Crafting timeless interior experiences through architectural excellence and curated minimalist
+                    design.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-2 gap-16">
+                <div class="flex flex-col gap-4">
+                    <span class="font-headline font-bold text-xs uppercase tracking-widest opacity-50">Legal</span>
+                    <a class="text-slate-300 text-sm hover:text-white transition-colors" href="#">Privacy Policy</a>
+                    <a class="text-slate-300 text-sm hover:text-white transition-colors" href="#">Terms of Service</a>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <span class="font-headline font-bold text-xs uppercase tracking-widest opacity-50">Social</span>
+                    <a class="text-slate-300 text-sm hover:text-white transition-colors" href="#">Instagram</a>
+                    <a class="text-slate-300 text-sm hover:text-white transition-colors" href="#">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div class="px-12 py-8 border-t border-white/10 text-center md:text-left max-w-screen-2xl mx-auto">
+            <p class="text-slate-400 font-inter text-xs">© 2024 LAND Interiors. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
